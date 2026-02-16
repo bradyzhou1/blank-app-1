@@ -328,7 +328,7 @@ else:
 
         st.write("Parents of children with autism are welcome to join us and become our beta testers!")
         st.link_button("Download HERE", "https://www.google.com")
-        st.markdown("Share this link to other beta testers: https://streamlit.io")
+        st.markdown("Share this link to other beta testers: https://parentlensai.streamlit.app")
 
     elif page == "Founder":
         st.title("🪄 Founder")
