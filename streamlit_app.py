@@ -8,6 +8,25 @@ st.set_page_config(page_title="User Portal", layout="wide")
 
 DB_FILE = "users.json"
 
+# ------------------ THEME ------------------
+
+st.markdown("""
+<style>
+/* Main app background */
+.stApp {
+    background-color: #10171c;
+}
+</style>
+""", unsafe_allow_html=True)
+
+st.markdown("""
+<style>
+section[data-testid="stSidebar"] {
+    background-color: #2B323D;
+}
+</style>
+""", unsafe_allow_html=True)
+
 # ------------------ DATABASE FUNCTIONS ------------------
 
 def load_users():
@@ -309,7 +328,7 @@ else:
 
         st.write("Parents of children with autism are welcome to join us and become our beta testers!")
         st.link_button("Download HERE", "https://www.google.com")
-        st.markdown("Share this link to other beta testers: https://streamlit.io")
+        st.markdown("Share this link to other beta testers: https://parentlensai.streamlit.app")
 
     elif page == "Founder":
         st.title("🪄 Founder")
