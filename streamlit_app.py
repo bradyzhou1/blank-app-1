@@ -308,7 +308,7 @@ else:
                  "challenges, and progress — without ever compromising privacy.")
 
         st.write("Parents of children with autism are welcome to join us and become our beta testers!")
-        st.link_button("Download HERE", "https://www.google.com")
+        st.link_button("Download HERE", "https://drive.google.com/drive/folders/1K9-1hZRYdFzRoc296yyhZN0fZzPD0MAt?usp=sharing")
         st.markdown("Share this link to other beta testers: https://parentlensai.streamlit.app")
 
     elif page == "Founder":
