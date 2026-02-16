@@ -8,25 +8,6 @@ st.set_page_config(page_title="User Portal", layout="wide")
 
 DB_FILE = "users.json"
 
-# ------------------ THEME ------------------
-
-st.markdown("""
-<style>
-/* Main app background */
-.stApp {
-    background-color: #10171c;
-}
-</style>
-""", unsafe_allow_html=True)
-
-st.markdown("""
-<style>
-section[data-testid="stSidebar"] {
-    background-color: #2B323D;
-}
-</style>
-""", unsafe_allow_html=True)
-
 # ------------------ DATABASE FUNCTIONS ------------------
 
 def load_users():
