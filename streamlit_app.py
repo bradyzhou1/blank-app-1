@@ -308,8 +308,8 @@ else:
                  "challenges, and progress — without ever compromising privacy.")
 
         st.write("Parents of children with autism are welcome to join us and become our beta testers!")
-        st.link_button("Download HERE", "https://www.google.com")
-        st.markdown("Share this link to other beta testers: https://streamlit.io")
+        st.link_button("Download HERE", "https://drive.google.com/drive/folders/1K9-1hZRYdFzRoc296yyhZN0fZzPD0MAt?usp=sharing")
+        st.markdown("Share this link to other beta testers: https://parentlensai.streamlit.app")
 
     elif page == "Founder":
         st.title("🪄 Founder")
@@ -325,6 +325,7 @@ else:
                 )
         
         st.image("masonbetter.JPG", width=400)
+
         st.header("The Story Behind ParentLensAI")
         st.write("⠀⠀⠀“What inspired me to create ParentLensAI was watching my parents  \n"
                 "navigate the daily challenges of caring for my autistic brother.  \n"
