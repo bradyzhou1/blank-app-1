@@ -323,6 +323,8 @@ else:
                 "Finalist of Georgia Tech K12 InVenture Prize State Final  \n"
                 "Principal Second Violin, Walton Chamber Orchestra"
                 )
+        
+        st.image("masonbetter.JPG", width=400)
 
         st.header("The Story Behind ParentLensAI")
         st.write("⠀⠀⠀“What inspired me to create ParentLensAI was watching my parents  \n"
@@ -374,39 +376,39 @@ else:
         user_data = users[st.session_state.username]
 
         st.write("### Change Username")
-        st.text_input("New Username", value=st.session_state.username, key="new_username")
+        st.text_input("New Username", value=st.session_state.username, key="new_username", width=600)
         if st.button("Update Username"):
             update_username()
         st.divider()
 
         st.write("### Update Your Information")
 
-        st.text_input("Email", value=user_data["email"], key="update_email")
+        st.text_input("Email", value=user_data["email"], key="update_email", width=600)
 
         genders = ["Male", "Female", "Other"]
-        st.selectbox("Child gender", genders, index=genders.index(user_data["gender"]), key="update_gender")
+        st.selectbox("Child gender", genders, index=genders.index(user_data["gender"]), key="update_gender", width=600)
 
-        st.number_input("Child age", min_value=0, max_value=120, value=user_data["age"], key="update_age")
+        st.number_input("Child age", min_value=0, max_value=120, value=user_data["age"], key="update_age", width=600)
 
         schools = ["Private", "Public", "Homeschool"]
-        st.selectbox("School Type", schools, index=schools.index(user_data["school_type"]), key="update_school_type")
+        st.selectbox("School Type", schools, index=schools.index(user_data["school_type"]), key="update_school_type", width=600)
 
         disorders = ["", "ASD/ADHD", "Other"]
-        st.selectbox("Type of special needs", disorders, index=disorders.index(user_data["special_type"]), key="update_special_type")
+        st.selectbox("Type of special needs", disorders, index=disorders.index(user_data["special_type"]), key="update_special_type", width=600)
 
-        st.number_input("Level of severity (1-5)", min_value=1, max_value=5, value=user_data["severity"], key="update_severity")
+        st.number_input("Level of severity (1-5)", min_value=1, max_value=5, value=user_data["severity"], key="update_severity", width=600)
 
         programs = ["None", "IEP", "SB10", "504 Plan", "Medicaid/Katie Beckett", "Other"] 
-        st.multiselect("Is your child covered by any special programs (multiselect)?", programs, default=user_data["programs"], key="update_programs")
+        st.multiselect("Is your child covered by any special programs (multiselect)?", programs, default=user_data["programs"], key="update_programs", width=600)
 
         therapies = ["None", "Speech", "OT", "PT", "ABA", "CBT", "Hippo", "Others"]
-        st.multiselect("Does your child recieve any therapies (multiselect)?", therapies, default=user_data["therapies"], key="update_therapies")
+        st.multiselect("Does your child recieve any therapies (multiselect)?", therapies, default=user_data["therapies"], key="update_therapies", width=600)
 
         meds = ["Yes", "No"]
-        st.selectbox("Does your child take medications for ASD or other disorders?", meds, index=meds.index(user_data["medication"]), key="update_medication")
+        st.selectbox("Does your child take medications for ASD or other disorders?", meds, index=meds.index(user_data["medication"]), key="update_medication", width=600)
 
         # Password change
-        st.text_input("New Password (leave blank to keep current password)", type="password", key="update_password")
+        st.text_input("New Password (leave blank to keep current password)", type="password", key="update_password", width=600)
 
         if st.button("💾 Save Changes"):
             update_account()
