@@ -1,2 +1,7 @@
 [theme]
-base="dark"
+primaryColor = "#ff6b6b"              # Warm coral red - friendly and welcoming
+backgroundColor = "#fff9e6"           # Soft cream yellow - warm and inviting
+secondaryBackgroundColor = "#f0f8ff"  # Alice blue - soft and gentle
+textColor = "#2d3436"                 # Soft dark gray - comfortable to read
+linkColor = "#fd79a8"                 # Playful pink - fun but readable
+borderColor = "#74b9ff"               # Sky blue borders - cheerful and bright
